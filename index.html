@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <link rel="shortcut icon" href="/frontend/img/convert the minimali.png" type="image/x-icon" />
+
+    <!-- GOOGLE FONTS (Poppins) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css"
+    />
+    <link rel="stylesheet" href="/frontend/css/swiper-bundle.min.css" />
+     <link rel="stylesheet" href="frontend/css/style.css" />
+    
+
+    <title>Solarizate</title>
+  </head>
+  <body>
+    <!-- Fondo Interactivo -->
+    <div class="interactive-bg"></div>
+    <!-- Overlay de transición de página -->
+    <div class="page-transition" id="page-transition">
+      <div class="page-transition-content">
+        <div class="page-transition-spinner"></div>
+        <div class="page-transition-text">Cargando...</div>
+      </div>
+    </div>
+
+    <!--Header-->
+
+    <header class="header" id="header">
+      <nav class="nav container">
+        <a href="" class="navL">
+          <img src="/frontend/img/convert the minimali.png" alt="favicon" class="navL-img" />
+          SOLARIZATE
+        </a>
+
+        <div class="navM" id="nav-menu">
+          <ul class="navList">
+            <li class="navItem">
+              <a href="#home" class="navLink active-link"> Inicio </a>
+            </li>
+            <li class="navItem">
+              <a href="#about" class="navLink"> Nosotros </a>
+            </li>
+            <li class="navItem">
+              <a href="iniciarSecion.html" class="navLink"> Iniciar Sesion </a>
+            </li>
+          </ul>
+
+          <div class="navclose" id="nav-close">
+            <i class="bx bx-x"></i>
+          </div>
+        </div>
+
+        <div class="navToggle" id="nav-toggle">
+          <i class="bx bx-grid-alt"></i>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main page-fade-in">
+      <!--HOME-->
+      <section class="home container" id="home">
+        <div class="swiper home-swiper">
+          <div class="swiper-wrapper">
+            <section>
+              <div class="homecont grid">
+                <div class="homedata">
+                  <h1 class="hometitle">SOLARIZATE</h1>
+                  <p class="homedes">
+                    Somos una empresa comprometida con transformar la manera en que se mide, gestiona y aprovecha la energía solar. Nuestra tecnología convierte datos en decisiones inteligentes.
+                  </p>
+                  <div class="homebut">
+                   
+                    <a href="registro.html" class="button">Registro</a>
+                  </div>
+                </div>
+
+                <div class="homegroup">
+                  <iframe style="border-radius: 50px;" width="500" height="400"  src="https://lookerstudio.google.com/embed/reporting/f4a64f20-5ad2-4523-9c7d-0f5827696456/page/fi9SF" frameborder="0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+                  <!-- <img src="/frontend/img/innovacion-energia-verde-arbol-energia-solar.png" alt="" class="homeimg" /> -->
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </section>
+
+      <!--CATEGORY-->
+      <section class="section category">
+        <h2 class="sectiontitle">
+          Tipos de <br />
+          Paneles Solares
+        </h2>
+
+        <div class="categorycontainer container grid">
+          <!-- Tarjeta 1: Monocristalino -->
+          <div class="categorydata">
+            <img src="/frontend/img/panelmonocromatico.png" alt="Panel Solar Monocristalino" class="categoryimg" />
+            <h3 class="categorytitle">Monocristalino</h3>
+            <p class="categorydescription">
+              Compuestos por células de un único cristal de silicio de alta pureza. Ofrecen la mayor eficiencia y un rendimiento superior, ideal para espacios limitados.
+            </p>
+          </div>
+
+          <!-- Tarjeta 2: Policristalino -->
+          <div class="categorydata">
+            <img src="/frontend/img/innovacion-energia-verde-arbol-energia-solar.png" alt="Panel Solar Policristalino" class="categoryimg" />
+            <h3 class="categorytitle">Policristalino</h3>
+            <p class="categorydescription">
+              Fabricados a partir de fragmentos de silicio. Tienen un proceso más simple y económico, ofreciendo una excelente relación costo-beneficio para instalaciones grandes.
+            </p>
+          </div>
+
+          <!-- Tarjeta 3: Película Delgada (Thin-Film) -->
+          <div class="categorydata">
+            <img src="/frontend/img/418171587_11684881.png" alt="Panel Solar de Película Delgada" class="categoryimg" />
+            <h3 class="categorytitle">Pelicula Delgada</h3>
+            <p class="categorydescription">
+              Hechos depositando capas de material fotovoltaico sobre un sustrato. Son ligeros, flexibles y versátiles, perfectos para superficies curvas o aplicaciones no convencionales.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!--ABOUT-->
+      <section class="section about" id="about">
+        <div class="aboutcontainer container grid">
+          <div class="about-image-wrapper">
+            <img src="/frontend/img/business-person-planning-alternative-energies.jpg" alt="Planeación de energías alternativas" class="aboutimg" />
+          </div>
+          <div class="aboutdata">
+            <h2 class="sectiontitle abouttitle">Nuestra <br />Filosofía</h2>
+            <!-- Tarjeta 1: Misión -->
+            <div class="about-card">
+              <h3>Nuestra Misión</h3>
+              <p>Empoderar a los hogares con tecnología inteligente para optimizar el uso de energía solar, promoviendo la sostenibilidad y el ahorro económico a través de datos claros y accionables.</p>
+            </div>
+            <!-- Tarjeta 2: Visión -->
+            <div class="about-card">
+              <h3>Nuestra Visión</h3>
+              <p>Ser la plataforma líder en la gestión de energía residencial, creando un futuro donde cada hogar sea energéticamente autosuficiente y contribuya activamente a un planeta más limpio.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- productos  mas adelante     
+      
+      <section class="section product" id="product">
+        <h2 class="sectiontitle">Productos</h2>
+
+        <div class="productcontainer container grid">
+          <div class="productcontent">
+            <img src="img/panelmonocromatico.png" alt="" class="productimg" />
+            <h3 class="producttitle">Lorem</h3>
+            <span class="productsubtitle">Lorem</span>
+            <span class="productprice">$1000</span>
+            <button class="button productbutton">
+              <i class="bx bx-cart-alt producticon"></i>
+            </button>
+          </div>
+          <div class="productcontent">
+            <img src="img/productos2.png" alt="" class="productimg" />
+            <h3 class="producttitle">Lorem</h3>
+            <span class="productsubtitle">Lorem</span>
+            <span class="productprice">$1000</span>
+            <button class="button productbutton">
+              <i class="bx bx-cart-alt producticon"></i>
+            </button>
+          </div>
+          <div class="productcontent">
+            <img src="img/productos3.png" alt="" class="productimg" />
+            <h3 class="producttitle">Lorem</h3>
+            <span class="productsubtitle">Lorem</span>
+            <span class="productprice">$1000</span>
+            <button class="button productbutton">
+              <i class="bx bx-cart-alt producticon"></i>
+            </button>
+          </div>
+          <div class="productcontent">
+            <img src="img/productos4.png" alt="" class="productimg" />
+            <h3 class="producttitle">Lorem</h3>
+            <span class="productsubtitle">Lorem</span>
+            <span class="productprice">$1000</span>
+            <button class="button productbutton">
+              <i class="bx bx-cart-alt producticon"></i>
+            </button>
+          </div>
+          <div class="productcontent">
+            <img src="img/productos5.png" alt="" class="productimg" />
+            <h3 class="producttitle">Lorem</h3>
+            <span class="productsubtitle">Lorem</span>
+            <span class="productprice">$1000</span>
+            <button class="button productbutton">
+              <i class="bx bx-cart-alt producticon"></i>
+            </button>
+          </div>
+          <div class="productcontent">
+            <img src="img/productos6.png" alt="" class="productimg" />
+            <h3 class="producttitle">Lorem</h3>
+            <span class="productsubtitle">Lorem</span>
+            <span class="productprice">$1000</span>
+            <button class="button productbutton">
+              <i class="bx bx-cart-alt producticon"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+      
+      -->
+      
+         
+      <!--DESCUENTO-->
+      <section class="section discount">
+        <div class="discountcontainer container grid">
+          <div class="discountdata">
+            <h2 class="discounttitle"> Quieres mas  <br />Informacion</h2>
+            <a href="#" class="button">Vamos</a>
+          </div>
+          <div class="discount-chart-wrapper">
+            <iframe src="https://lookerstudio.google.com/embed/reporting/f3c5b2c9-37ad-4ff7-ab22-58af596bbf2b/page/f9HTF" frameborder="0" allowfullscreen sandbox="allow-storage-access-by-user-activation allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!--LO NUEVO
+      <section class="section new" id="new">
+        <h2 class="sectiontitle">Nuevos</h2>
+
+        <div class="newcontainer container">
+          <div class="swiper new-swiper">
+            <div class="swiper-wrapper">
+              <div class="newcontent swiper-slide">
+                <div class="newtag">Nuvo</div>
+                <img src="img/productos4.png" alt="" class="newimg" />
+                <h3 class="newtitle">Lorem</h3>
+                <span class="newsubtitle">lorem</span>
+                <div class="newprices">
+                  <span class="newprice">$1510</span>
+                  <span class="newdiscount">$1810</span>
+                  <button class="button newbutton">
+                    <i class="bx bx-cart-alt newicon"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="newcontent swiper-slide">
+                <div class="newtag">Nuvo</div>
+                <img src="img/productos2.png" alt="" class="newimg" />
+                <h3 class="newtitle">Lorem</h3>
+                <span class="newsubtitle">lorem</span>
+                <div class="newprices">
+                  <span class="newprice">$1510</span>
+                  <span class="newdiscount">$1810</span>
+                  <button class="button newbutton">
+                    <i class="bx bx-cart-alt newicon"></i>
+                  </button>
+                </div>
+              </div>
+
+              <div class="newcontent swiper-slide">
+                <div class="newtag">Nuvo</div>
+                <img src="img/productos3.png" alt="" class="newimg" />
+                <h3 class="newtitle">Lorem</h3>
+                <span class="newsubtitle">lorem</span>
+                <div class="newprices">
+                  <span class="newprice">$1510</span>
+                  <span class="newdiscount">$1810</span>
+                  <button class="button newbutton">
+                    <i class="bx bx-cart-alt newicon"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      -->
+
+      <!--CORREO-->
+
+      <section class="section newsletter">
+        <div class="newslc container">          
+          <h2 class="sectiontitle">Noticias</h2>
+          <p class="newsld">Quieres mas Informacion</p>
+          <form action="" class="newslf">
+            <input type="text" placeholder="Correo" class="newslin" />
+            <button class="button">Subscribete</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <!--FOOTER-->
+    <footer class="footer section">
+      <div class="footercontainer container grid">
+        <div class="footercontent">
+          <a href="#" class="footerL">
+            <img src="frontend/img/convert the minimali.png" alt="" class="footerL-img" />
+            Creadores de Solarizate
+          </a>
+
+          <p class="footerdescription">
+            Juan Camilo Zea Gonzalez <br />
+            Juan Diego Mejia Alcaraz <br />
+          </p>
+
+          <div class="footersocial">
+            <a href="#" target="_blank" class="footersocial-link">
+              <i class="bx bxl-facebook"></i>
+            </a>
+            <a href="#" target="_blank" class="footersocial-link">
+              <i class="bx bxl-instagram-alt"></i>
+            </a>
+            <a href="#" target="_blank" class="footersocial-link">
+              <i class="bx bxl-twitter"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footercontent">
+          <h3 class="footertitle">Servicios</h3>
+          <ul class="footerlinks">
+            <li>
+              <a  class="footerlink">Hogares</a>
+            </li>
+            <li>
+              <a  class="footerlink">Paneces solares</a>
+            </li>
+            <li>
+              <a class="footerlink">Electrodomesticos</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footercontent">
+          <h3 class="footertitle">Nosotros</h3>
+          <ul class="footerlinks">
+            <li>
+              <a  class="footerlink">Contactanos</a>
+            </li>
+            <li>
+              <a  class="footerlink">+57 3117072018</a>
+            </li>
+            <li>
+              <a  class="footerlink">+57 3016491024</a>
+            </li>
+          </ul>
+        </div>
+        <div class="footercontent">
+          <h3 class="footertitle">productos</h3>
+          <ul class="footerlinks">
+            <li>
+              <a  class="footerlink">Paneles solares</a>
+            </li>
+            <li>
+              <a  class="footerlink">Mapa de calor</a>
+            </li>
+            <li>
+              <a class="footerlink">Sobre nosotros</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <span class="footercopy">® Solarizate todos los derechos  reservados 2025</span>
+    </footer>
+
+    <!--FOOTER-->
+    <a href="#" class="scrollup" id="scroll-up">
+      <i class="bx bx-up-arrow-alt scrollupicon"></i>
+    </a>
+
+    <!--JAVASCRIPT-->
+    <script src="/frontend/js/scrollreveal.min.js"></script>
+
+    <script src="/frontend/js/swiper-bundle.min.js"></script>
+
+    <script src="/frontend/js/main.js"></script> 
+    
+    <!-- Sistema de transiciones de página -->
+    <script src="/frontend/js/page-transitions.js"></script>
+  </body>
+</html>
